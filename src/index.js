@@ -5,6 +5,7 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 
 
+/* Disabled for now: page HTML belongs in public/index.html
 <html lang="en">
 <head>
 <script src="http://localhost:3000"></script>
@@ -24,6 +25,7 @@ import reportWebVitals from './reportWebVitals';
   <script src="src/main.js"></script>
 </body>
 </html>
+*/
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
